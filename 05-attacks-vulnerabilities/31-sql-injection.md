@@ -193,9 +193,6 @@ Without looking at the lesson, explain:
 - Distinguish evidence of vulnerable code from evidence of an actual compromise.
 
 ## Further learning and references
-
-Primary documentation for further study (URLs not live-verified):
-
 - [OWASP SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
 - [Python sqlite3 documentation](https://docs.python.org/3/library/sqlite3.html)
 - [MITRE CWE-89: SQL Injection](https://cwe.mitre.org/data/definitions/89.html)
