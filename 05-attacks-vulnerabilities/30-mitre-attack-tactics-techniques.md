@@ -183,9 +183,6 @@ Without looking at the lesson, explain:
 - Use mappings to support defensive investigation and coverage assessment, not to substitute for evidence.
 
 ## Further learning and references
-
-Primary documentation (URLs should be checked before publication):
-
 - [MITRE ATT&CK](https://attack.mitre.org/) — official knowledge base.
 - [Enterprise matrix](https://attack.mitre.org/matrices/enterprise/) — explore the relationship between tactics and techniques.
 - [Initial Access — TA0001](https://attack.mitre.org/tactics/TA0001/) — tactical objective.
