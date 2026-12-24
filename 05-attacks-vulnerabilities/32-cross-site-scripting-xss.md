@@ -197,9 +197,6 @@ Without looking at the lesson, explain:
 - Apply defense in depth without neglecting the underlying rendering flaw.
 
 ## Further learning and references
-
-Primary documentation for further reading (URLs not live-verified for this edition):
-
 - [OWASP Cross Site Scripting Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
 - [MDN: Node.textContent](https://developer.mozilla.org/en-US/docs/Web/API/Node/textContent)
 - [MDN: Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP)
