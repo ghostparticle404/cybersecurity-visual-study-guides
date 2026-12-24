@@ -172,9 +172,6 @@ Without looking at the guide, explain:
 - HTTPS does not establish that a website is safe in every other respect.
 
 ## 14. Further learning and references
-
-Primary references for further reading (URLs should be checked before publication):
-
 - [RFC 8446 — TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446)
 - [RFC 9525 — Service Identity in TLS](https://www.rfc-editor.org/rfc/rfc9525)
 - [OWASP Transport Layer Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html)
