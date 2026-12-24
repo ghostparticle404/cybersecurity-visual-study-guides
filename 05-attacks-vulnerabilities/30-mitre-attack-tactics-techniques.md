@@ -25,7 +25,10 @@ By the end of this lesson, you can:
 
 MITRE ATT&CK (Adversarial Tactics, Techniques, and Common Knowledge) is a publicly available knowledge base of adversary behavior grounded in real-world observations. We will focus on its Enterprise domain.
 
-A **tactic** describes why an adversary performs an action: the tactical objective. A **technique** describes how that objective may be pursued. A **sub-technique** describes a more specific form of a technique. A **procedure** is a concrete implementation or observed use of a technique or sub-technique.
+- A **tactic** describes why an adversary performs an action: the tactical objective. 
+- A **technique** describes how that objective may be pursued. 
+- A **sub-technique** describes a more specific form of a technique. 
+- A **procedure** is a concrete implementation or observed use of a technique or sub-technique.
 
 ATT&CK is a vocabulary for behavior, not a prediction that every adversary will follow the same sequence.
 
